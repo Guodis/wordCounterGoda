@@ -6,6 +6,7 @@
     <string name="Zenklai">Ženklių skaičius:</string>
     <string name="Zodziai">Zodžių skaičius:</string>
     <string name="suskaiciuokime">Suskaiciuokime</string>
+    <string name="toast_empty">Įveskite tekstą!</string>
 
     <string-array name="optionsArray">
         <item>Žodžiai</item>
