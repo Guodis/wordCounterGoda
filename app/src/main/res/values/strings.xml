@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Word Counter Goda</string>
+    <string name="veskite_tekst">Įveskite tekstą:</string>
+    <string name="skaiciuoti">Suskaičiuokime</string>
+    <string name="rezultatas">Rezultatas:</string>
+    <string name="Zenklai">Ženklių skaičius:</string>
+    <string name="Zodziai">Zodžių skaičius:</string>
+    <string name="suskaiciuokime">Suskaiciuokime</string>
+
+    <string-array name="optionsArray">
+        <item>Žodžiai</item>
+        <item>Ženklai</item>
+    </string-array>
+</resources>
