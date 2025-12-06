@@ -6,7 +6,7 @@ public class Counter {
         if (text == null || text.trim().isEmpty()) {
             return 0;
         }
-        String[] words = text.trim().split(" ");
+        String[] words = text.trim().split("\\s+");
         return words.length;
     }
 
